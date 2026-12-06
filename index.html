@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Plumage1206 — side a</title>
+  <meta name="description" content="Plumage1206 — a game developer studying software engineering and digital animation at UESTC. Five discs: about, experience, artistic corner, skills and contact.">
+  <meta name="author" content="Plumage1206">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23111'/%3E%3Ccircle cx='32' cy='32' r='20' fill='%23c6c5bf'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23050505'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="archive is-booting" id="archive">
+    <header class="topbar">
+      <a class="wordmark" href="#" id="home-link" aria-label="Plumage1206 — personal archive">
+        <span class="wordmark-main">Plumage1206</span>
+        <span class="wordmark-sub">game developer / personal archive</span>
+      </a>
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Enable sound">
+        <span class="sound-icon" aria-hidden="true">
+          <svg class="icon-waves" viewBox="0 0 24 24"><path d="M3.5 9.5h3L11 6v12l-4.5-3.5h-3v-5Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M14.5 8.5a5 5 0 0 1 0 7M17 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <svg class="icon-muted" viewBox="0 0 24 24"><path d="M3.5 9.5h3L11 6v12l-4.5-3.5h-3v-5Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m15 9.5 4.5 5M19.5 9.5l-4.5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="sound-label">Sound on</span>
+      </button>
+    </header>
+
+    <main class="stage">
+      <div class="case-stage">
+        <div class="jewel" id="jewel" data-state="open">
+          <div class="jewel-lid">
+            <span class="lid-gloss" aria-hidden="true"></span>
+            <span class="lid-clear" aria-hidden="true"></span>
+            <span class="screw screw--tl" aria-hidden="true"></span>
+            <span class="screw screw--tr" aria-hidden="true"></span>
+          </div>
+          <div class="jewel-tray">
+            <div class="hub" id="drop-zone">
+              <span class="hub-recess" aria-hidden="true"></span>
+              <span class="hub-ring" aria-hidden="true"></span>
+              <span class="hub-hole" aria-hidden="true"></span>
+              <span class="hub-hint" id="hub-hint">insert disc</span>
+              <span class="hub-disc" id="hub-disc" hidden></span>
+            </div>
+            <span class="tray-rib tray-rib--l" aria-hidden="true"></span>
+            <span class="tray-rib tray-rib--r" aria-hidden="true"></span>
+            <span class="tray-label">CD-R / 80min / 700MB</span>
+          </div>
+          <span class="jewel-spine" aria-hidden="true"></span>
+          <span class="jewel-edge jewel-edge--l" aria-hidden="true"></span>
+          <span class="jewel-edge jewel-edge--r" aria-hidden="true"></span>
+        </div>
+
+        <button class="intro-play" id="intro-play" type="button" aria-label="Play intro music" title="Play intro">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7L8 5Z" fill="currentColor"/></svg>
+        </button>
+        <p class="hint">drag a disc into the case <span aria-hidden="true">·</span> 或点击任意一张</p>
+      </div>
+
+      <section class="pile" id="pile" aria-label="Archive of five discs"></section>
+
+      <footer class="archive-foot">
+        <p class="foot-left">five discs <span aria-hidden="true">·</span> side a</p>
+        <p class="foot-right" id="archive-track">sound off <span aria-hidden="true">·</span> click to enable</p>
+      </footer>
+    </main>
+  </div>
+
+  <section class="reader" id="reader" hidden tabindex="-1" aria-label="Disc archive reader">
+    <header class="reader-top">
+      <div class="reader-top-left">
+        <button class="eject" id="eject" type="button">← eject</button>
+        <span class="reader-wordmark">Plumage1206</span>
+      </div>
+      <p class="reader-mark" id="reader-mark">disc 01 / about me</p>
+      <button class="sound-toggle sound-toggle--reader" id="sound-toggle-reader" type="button" aria-pressed="false" aria-label="Enable sound">
+        <span class="sound-icon" aria-hidden="true">
+          <svg class="icon-waves" viewBox="0 0 24 24"><path d="M3.5 9.5h3L11 6v12l-4.5-3.5h-3v-5Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M14.5 8.5a5 5 0 0 1 0 7M17 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <svg class="icon-muted" viewBox="0 0 24 24"><path d="M3.5 9.5h3L11 6v12l-4.5-3.5h-3v-5Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m15 9.5 4.5 5M19.5 9.5l-4.5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="sound-label">Sound on</span>
+      </button>
+    </header>
+
+    <div class="reader-main" id="reader-main">
+      <nav class="rail" id="rail" aria-label="Disc index"></nav>
+      <article class="doc" id="doc">
+        <header class="doc-head">
+          <p class="doc-eyebrow" id="doc-eyebrow">track 01 · 2026</p>
+          <div class="doc-heading">
+            <div class="doc-heading-text">
+              <h1 class="doc-title" id="doc-title">about me</h1>
+              <p class="doc-zh" id="doc-zh"></p>
+            </div>
+            <div class="doc-avatar" id="doc-avatar" hidden>
+              <img src="assets/avatar.jpg" alt="Plumage1206 的头像">
+            </div>
+          </div>
+          <p class="doc-note" id="doc-note">the person behind the disc</p>
+          <span class="doc-rule" aria-hidden="true"></span>
+        </header>
+        <div class="doc-body" id="doc-body"></div>
+      </article>
+    </div>
+
+    <footer class="reader-foot">
+      <p class="now" id="now">now playing — sound off</p>
+      <p class="audio-hint" id="audio-hint">sound off · click to enable</p>
+    </footer>
+  </section>
+
+  <div class="loading" id="loading" hidden role="status" aria-live="polite">
+    <div class="loading-disc-wrap">
+      <div class="loading-disc surface-white" id="loading-disc" aria-hidden="true">
+        <span class="loading-grooves"></span>
+        <span class="loading-sheen"></span>
+        <span class="loading-hole"></span>
+      </div>
+      <span class="loading-triangle" aria-hidden="true"></span>
+    </div>
+    <p class="loading-text">Opening archive…</p>
+    <div class="loading-bar" aria-hidden="true"><span id="loading-progress"></span></div>
+    <p class="loading-meta" id="loading-meta">01 / about me</p>
+  </div>
+
+  <div class="drag-layer" id="drag-layer" aria-hidden="true"></div>
+  <div class="sr-only" id="live" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
