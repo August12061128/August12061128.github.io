@@ -1,38 +1,34 @@
-SIDE A — BGM 放这里
-==================
+SIDE A — BGM
+============
 
-网站会按下面的文件名寻找本地 MP3。把文件放进本文件夹（audio/）即可，
-刷新页面后，初始界面和每张碟就会播放对应的歌。
+网站现在的主 BGM：
 
-需要放的文件：
-----------------
-00-the-greatest-show.mp3     初始界面 / disc 01 前的档案室氛围
-01-safe-and-sound.mp3        about me       — Safe & Sound
-02-the-story-of-tonight.mp3  experience     — The Story of Tonight
-03-bohemian-rhapsody.mp3     artistic corner — Bohemian Rhapsody
-04-under-pressure.mp3        skills & tools  — Under Pressure
-05-umbrella.mp3              say hi          — Umbrella
+  audio/bohemian-rhapsody.mp3    Queen — Bohemian Rhapsody
 
-选歌来源：网易云歌单「∞」
-https://163cn.tv/bmDFpOL0
+切换唱片或页面时，这首歌会继续播放，不会从头重来。
+右上角 Sound 图标可以随时开关。
 
-  00  The Greatest Show — The Greatest Showman Ensemble  (id 515535828)
-  01  Safe & Sound — Taylor Swift, The Civil Wars          (id 2001472)
-  02  The Story of Tonight — Hamilton Original Broadway Cast (id 35804602)
-  03  Bohemian Rhapsody — Queen                            (id 1868553)
-  04  Under Pressure — Queen & David Bowie                 (id 472045245)
-  05  Umbrella — Rihanna, JAY-Z                            (id 21563094)
-
-版权说明
---------
-网易云上的音频受版权保护，不能直接下载或内嵌。请只在你有权使用的前提下，
-自行导出/购买这些歌曲，或换成任何你拥有使用权的音乐，再按上面的文件名放入。
-
-没有文件时
-----------
-如果找不到对应 MP3，网站会自动播放一段合成的「档案室底噪」（Web Audio 合成），
-保证每张碟打开时仍有声音。页面右下角会提示缺少的文件名，并给出网易云链接。
-
-想换歌
+轻触音
 ------
-改 app.js 里的 TRACKS（文件名、歌名、艺人、网易云链接）即可。
+点击唱片、切换左侧页面、eject、复制邮箱、页面链接和声音开关时，
+都会有一声很轻的触感音。
+
+如果主 BGM 不存在
+----------------
+网站会用 Web Audio 为每个 part 合成不同的原创氛围 BGM：
+
+  首页 / Side A
+  about me / Paper Morning
+  experience / Field Notes
+  artistic / Blue Hour
+  skills / Workbench
+  say hi / Afterglow
+
+想恢复每碟不同 BGM
+------------------
+改 app.js 里的 TRACKS 映射，把六个 key 指向不同的 MP3 和曲目信息。
+
+版权
+----
+Bohemian Rhapsody 受版权保护。这个 MP3 由你提供；如果发布到公开的
+GitHub Pages，等于公开分发这首歌，请确认你有权这样做，或只在本地使用。

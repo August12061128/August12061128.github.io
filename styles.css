@@ -644,6 +644,8 @@ a {
   z-index: 2;
   width: 72%;
   transform: rotate(var(--lr, -4deg));
+  transform-origin: 50% 55%;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.5s ease;
   pointer-events: none;
 }
 
@@ -1013,6 +1015,20 @@ body.is-dragging {
   font-weight: 400;
   letter-spacing: -0.045em;
   line-height: 0.98;
+  transform-origin: left center;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.5s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .disc:hover .disc-label {
+    transform: rotate(var(--lr, -4deg)) translateY(-6px) scale(1.06);
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.3));
+  }
+
+  .doc-title:hover {
+    transform: translateY(-5px) scale(1.025);
+    filter: drop-shadow(0 10px 22px rgba(241, 240, 234, 0.1));
+  }
 }
 
 .doc-zh {

@@ -181,52 +181,125 @@
     }
   ];
 
-  const TRACKS = {
-    archive: {
-      file: 'audio/00-the-greatest-show.mp3',
-      title: 'The Greatest Show',
-      artist: 'The Greatest Showman Ensemble',
-      ne: 'https://music.163.com/#/song?id=515535828'
-    },
-    about: {
-      file: 'audio/01-safe-and-sound.mp3',
-      title: 'Safe & Sound',
-      artist: 'Taylor Swift, The Civil Wars',
-      ne: 'https://music.163.com/#/song?id=2001472'
-    },
-    experience: {
-      file: 'audio/02-the-story-of-tonight.mp3',
-      title: 'The Story of Tonight',
-      artist: 'Hamilton Original Broadway Cast',
-      ne: 'https://music.163.com/#/song?id=35804602'
-    },
-    artistic: {
-      file: 'audio/03-bohemian-rhapsody.mp3',
-      title: 'Bohemian Rhapsody',
-      artist: 'Queen',
-      ne: 'https://music.163.com/#/song?id=1868553'
-    },
-    skills: {
-      file: 'audio/04-under-pressure.mp3',
-      title: 'Under Pressure',
-      artist: 'Queen & David Bowie',
-      ne: 'https://music.163.com/#/song?id=472045245'
-    },
-    contact: {
-      file: 'audio/05-umbrella.mp3',
-      title: 'Umbrella',
-      artist: 'Rihanna, JAY-Z',
-      ne: 'https://music.163.com/#/song?id=21563094'
-    }
+  const SITE_TRACK = {
+    file: 'audio/bohemian-rhapsody.mp3',
+    title: 'Bohemian Rhapsody',
+    artist: 'Queen',
+    ne: 'https://music.163.com/#/song?id=1868553'
   };
 
-  const ROOT_NOTES = {
-    archive: 98,
-    about: 146.83,
-    experience: 110,
-    artistic: 116.54,
-    skills: 82.41,
-    contact: 130.81
+  const TRACKS = {
+    archive: SITE_TRACK,
+    about: SITE_TRACK,
+    experience: SITE_TRACK,
+    artistic: SITE_TRACK,
+    skills: SITE_TRACK,
+    contact: SITE_TRACK
+  };
+
+  const BEDS = {
+    archive: {
+      title: 'Side A',
+      root: 98,
+      chord: [0, 7, 12, 15, 19],
+      scale: [0, 3, 5, 7, 10, 12, 15, 19],
+      motif: [0, 3, 5, 7, 5, 3],
+      step: 2.8,
+      lead: 'sine',
+      octave: 2,
+      leadGain: 0.055,
+      release: 2.2,
+      filter: 620,
+      air: 0.018,
+      airFreq: 900,
+      lfo: 0.05,
+      pulse: 0
+    },
+    about: {
+      title: 'Paper Morning',
+      root: 146.83,
+      chord: [0, 4, 7, 11, 14],
+      scale: [0, 2, 4, 7, 9, 12, 16],
+      motif: [0, 4, 2, 6, 4, 1],
+      step: 2.2,
+      lead: 'triangle',
+      octave: 2,
+      leadGain: 0.05,
+      release: 1.8,
+      filter: 1500,
+      air: 0.014,
+      airFreq: 2600,
+      lfo: 0.07,
+      pulse: 0
+    },
+    experience: {
+      title: 'Field Notes',
+      root: 110,
+      chord: [0, 3, 7, 10, 14],
+      scale: [0, 2, 3, 5, 7, 10, 12],
+      motif: [0, 3, 2, 5, 3, 6],
+      step: 1.7,
+      lead: 'triangle',
+      octave: 2,
+      leadGain: 0.048,
+      release: 1.4,
+      filter: 1050,
+      air: 0.02,
+      airFreq: 1400,
+      lfo: 0.09,
+      pulse: 0.015
+    },
+    artistic: {
+      title: 'Blue Hour',
+      root: 116.54,
+      chord: [0, 5, 7, 12, 17],
+      scale: [0, 2, 5, 7, 9, 12, 14],
+      motif: [0, 5, 2, 6, 5, 3],
+      step: 3.2,
+      lead: 'sine',
+      octave: 2,
+      leadGain: 0.055,
+      release: 3,
+      filter: 1250,
+      air: 0.016,
+      airFreq: 2200,
+      lfo: 0.04,
+      pulse: 0
+    },
+    skills: {
+      title: 'Workbench',
+      root: 82.41,
+      chord: [0, 7, 12, 15, 19],
+      scale: [0, 2, 3, 5, 7, 10, 12],
+      motif: [0, 4, 2, 6, 4, 1],
+      step: 1.15,
+      lead: 'triangle',
+      octave: 2,
+      leadGain: 0.032,
+      release: 0.9,
+      filter: 1800,
+      air: 0.022,
+      airFreq: 3200,
+      lfo: 0.12,
+      pulse: 0.012
+    },
+    contact: {
+      title: 'Afterglow',
+      root: 130.81,
+      chord: [0, 4, 7, 9, 14],
+      scale: [0, 2, 4, 7, 9, 12, 16],
+      motif: [0, 4, 2, 6, 4, 1],
+      step: 2.6,
+      lead: 'sine',
+      octave: 2,
+      leadGain: 0.055,
+      release: 2.4,
+      filter: 1350,
+      air: 0.013,
+      airFreq: 2400,
+      lfo: 0.06,
+      pulse: 0
+    }
   };
 
   const PILE = [
@@ -297,8 +370,12 @@
   let audioToken = 0;
   let volumeTimer = null;
   let volumeResolve = null;
-  let fallbackAudio = null;
+  let generativeAudio = null;
   let audioCtx = null;
+  let sfxBus = null;
+  let noiseBuffer = null;
+  let impulseBuffer = null;
+  let currentAudioFile = null;
 
   const audio = new Audio();
   audio.loop = true;
@@ -624,6 +701,7 @@
     currentSourceDisc = disc;
     insertedKey = key;
     startAudio(key);
+    playTactile('insert', key);
 
     const target = hubTarget();
     const dx = target.cx - (rect.left + rect.width / 2);
@@ -740,6 +818,7 @@
     currentView = 'archive';
 
     reader.classList.remove('is-open');
+    playTactile('eject', key || 'archive');
     startAudio('archive');
     liveAnnounce('Disc ejected.');
 
@@ -958,6 +1037,11 @@
       return;
     }
 
+    if (audioMode === 'file' && currentAudioFile === track.file && !audio.paused) {
+      refreshAudioUI();
+      return;
+    }
+
     audioMode = 'pending';
     refreshAudioUI();
 
@@ -980,7 +1064,8 @@
           refreshAudioUI();
           return;
         }
-        startFallback(key);
+        currentAudioFile = null;
+        startGenerative(key);
       };
 
       const onError = () => {
@@ -1003,9 +1088,10 @@
         .then(() => {
           audio.removeEventListener('error', onError);
           if (token !== audioToken || !soundEnabled) return;
-          stopFallback();
+          stopGenerative();
+          currentAudioFile = track.file;
           audioMode = 'file';
-          fadeAudioTo(0.75, 900);
+          fadeAudioTo(0.6, 900);
           refreshAudioUI();
         })
         .catch((err) => {
@@ -1026,7 +1112,7 @@
       cancelFade();
       audio.pause();
       audio.volume = 0;
-      stopFallback();
+      stopGenerative();
       audioMode = 'off';
       refreshAudioUI();
     } else {
@@ -1037,29 +1123,142 @@
   function onSoundClick() {
     hasGesture = true;
     ensureAudioContext();
+    const key = currentView === 'reader' && currentKey ? currentKey : 'archive';
     if (!soundEnabled) {
       setSoundEnabled(true);
+      playTactile('toggle', key);
       return;
     }
-    if (audioMode === 'file' || audioMode === 'roomtone') {
+
+    playTactile('toggle', key);
+    if (audioMode === 'file' || audioMode === 'generative') {
       setSoundEnabled(false);
     } else {
-      startAudio(currentView === 'reader' && currentKey ? currentKey : 'archive');
+      startAudio(key);
     }
   }
 
   function onIntroClick() {
     hasGesture = true;
     ensureAudioContext();
-    if (soundEnabled && (audioMode === 'file' || audioMode === 'roomtone')) {
+    const key = 'archive';
+    if (soundEnabled && (audioMode === 'file' || audioMode === 'generative')) {
+      playTactile('toggle', key);
       setSoundEnabled(false);
     } else {
       soundEnabled = true;
-      startAudio('archive');
+      startAudio(key);
+      playTactile('toggle', key);
     }
   }
 
-  function startFallback(key) {
+  function getNoiseBuffer(ctx) {
+    if (noiseBuffer) return noiseBuffer;
+    const length = Math.floor(ctx.sampleRate * 0.6);
+    const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < data.length; i += 1) {
+      data[i] = Math.random() * 2 - 1;
+    }
+    noiseBuffer = buffer;
+    return buffer;
+  }
+
+  function getImpulse(ctx) {
+    if (impulseBuffer) return impulseBuffer;
+    const length = Math.floor(ctx.sampleRate * 2.4);
+    const impulse = ctx.createBuffer(2, length, ctx.sampleRate);
+    for (let channel = 0; channel < 2; channel += 1) {
+      const data = impulse.getChannelData(channel);
+      for (let i = 0; i < data.length; i += 1) {
+        const t = i / data.length;
+        data[i] = (Math.random() * 2 - 1) * Math.pow(1 - t, 2.6);
+      }
+    }
+    impulseBuffer = impulse;
+    return impulse;
+  }
+
+  function ensureSfxBus(ctx) {
+    if (!sfxBus) {
+      sfxBus = ctx.createGain();
+      sfxBus.gain.value = 0.36;
+      sfxBus.connect(ctx.destination);
+    }
+    return sfxBus;
+  }
+
+  function playTactile(kind = 'tap', key = 'archive') {
+    if (!soundEnabled) return;
+    const ctx = ensureAudioContext();
+    if (!ctx) return;
+
+    const bed = BEDS[key] || BEDS.archive;
+    const bus = ensureSfxBus(ctx);
+    const now = ctx.currentTime;
+
+    const transient = (frequency, q, peak, duration) => {
+      const source = ctx.createBufferSource();
+      source.buffer = getNoiseBuffer(ctx);
+      const band = ctx.createBiquadFilter();
+      band.type = 'bandpass';
+      band.frequency.setValueAtTime(frequency, now);
+      band.Q.value = q;
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(peak, now + 0.006);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+      source.connect(band);
+      band.connect(gain);
+      gain.connect(bus);
+      source.start(now);
+      source.stop(now + duration + 0.05);
+      return band;
+    };
+
+    if (kind === 'insert') {
+      const osc = ctx.createOscillator();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(bed.root * 0.8, now);
+      osc.frequency.exponentialRampToValueAtTime(bed.root * 0.45, now + 0.12);
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(0.1, now + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
+      osc.connect(gain);
+      gain.connect(bus);
+      osc.start(now);
+      osc.stop(now + 0.25);
+      transient(2600 + bed.root * 3, 0.7, 0.055, 0.055);
+      return;
+    }
+
+    if (kind === 'eject') {
+      const band = transient(1800, 0.5, 0.028, 0.2);
+      band.frequency.exponentialRampToValueAtTime(620, now + 0.2);
+      return;
+    }
+
+    if (kind === 'switch') {
+      transient(2400 + bed.root * 6, 1.2, 0.045, 0.035);
+      const osc = ctx.createOscillator();
+      osc.type = 'sine';
+      osc.frequency.value = bed.root * 8;
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(0.028, now + 0.004);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.09);
+      osc.connect(gain);
+      gain.connect(bus);
+      osc.start(now);
+      osc.stop(now + 0.1);
+      return;
+    }
+
+    transient(1800 + bed.root * 5, 0.9, 0.035, 0.03);
+  }
+
+  function startGenerative(key) {
     const ctx = ensureAudioContext();
     if (!ctx) {
       audioMode = 'pending';
@@ -1067,48 +1266,55 @@
       return;
     }
 
-    stopFallback();
+    stopGenerative();
 
+    const bed = BEDS[key] || BEDS.archive;
     const master = ctx.createGain();
     master.gain.value = 0.0001;
 
     const filter = ctx.createBiquadFilter();
     filter.type = 'lowpass';
-    filter.frequency.value = 760;
-    filter.Q.value = 0.5;
+    filter.frequency.value = bed.filter;
+    filter.Q.value = 0.55;
     master.connect(filter);
-    filter.connect(ctx.destination);
+
+    const dry = ctx.createGain();
+    dry.gain.value = 0.82;
+    filter.connect(dry);
+    dry.connect(ctx.destination);
+
+    const reverb = ctx.createConvolver();
+    reverb.buffer = getImpulse(ctx);
+    const wet = ctx.createGain();
+    wet.gain.value = 0.26;
+    filter.connect(reverb);
+    reverb.connect(wet);
+    wet.connect(ctx.destination);
 
     const nodes = [];
-    const root = ROOT_NOTES[key] || ROOT_NOTES.archive;
 
-    [1, 1.5, 2, 2.997, 4.02].forEach((ratio, index) => {
+    bed.chord.forEach((semitone, index) => {
       const osc = ctx.createOscillator();
       osc.type = index % 2 ? 'sine' : 'triangle';
-      osc.frequency.value = root * ratio;
-      osc.detune.value = (index - 2) * 5;
+      osc.frequency.value = bed.root * Math.pow(2, semitone / 12);
+      osc.detune.value = (index - 2) * 4;
       const gain = ctx.createGain();
-      gain.gain.value = 0.05 / (1 + index * 0.9);
+      gain.gain.value = 0.055 / (1 + index * 0.85);
       osc.connect(gain);
       gain.connect(master);
       osc.start();
       nodes.push(osc);
     });
 
-    const noiseBuffer = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
-    const data = noiseBuffer.getChannelData(0);
-    for (let i = 0; i < data.length; i += 1) {
-      data[i] = (Math.random() * 2 - 1) * 0.6;
-    }
     const noise = ctx.createBufferSource();
-    noise.buffer = noiseBuffer;
+    noise.buffer = getNoiseBuffer(ctx);
     noise.loop = true;
     const noiseFilter = ctx.createBiquadFilter();
     noiseFilter.type = 'bandpass';
-    noiseFilter.frequency.value = 1100;
-    noiseFilter.Q.value = 0.6;
+    noiseFilter.frequency.value = bed.airFreq;
+    noiseFilter.Q.value = 0.55;
     const noiseGain = ctx.createGain();
-    noiseGain.gain.value = 0.03;
+    noiseGain.gain.value = bed.air;
     noise.connect(noiseFilter);
     noiseFilter.connect(noiseGain);
     noiseGain.connect(master);
@@ -1117,32 +1323,80 @@
 
     const lfo = ctx.createOscillator();
     lfo.type = 'sine';
-    lfo.frequency.value = 0.06;
+    lfo.frequency.value = bed.lfo;
     const lfoGain = ctx.createGain();
-    lfoGain.gain.value = 200;
+    lfoGain.gain.value = 180;
     lfo.connect(lfoGain);
     lfoGain.connect(filter.frequency);
     lfo.start();
     nodes.push(lfo);
 
+    const timers = [];
+    let step = 0;
+
+    const playLead = () => {
+      if (!generativeAudio || generativeAudio.ctx !== ctx) return;
+      const noteIndex = bed.motif[step % bed.motif.length] % bed.scale.length;
+      const frequency = bed.root * Math.pow(2, bed.scale[noteIndex] / 12 + bed.octave);
+      const at = ctx.currentTime + 0.02;
+
+      const osc = ctx.createOscillator();
+      osc.type = bed.lead;
+      osc.frequency.setValueAtTime(frequency, at);
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.0001, at);
+      gain.gain.exponentialRampToValueAtTime(bed.leadGain, at + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, at + bed.release);
+      osc.connect(gain);
+      gain.connect(master);
+      osc.start(at);
+      osc.stop(at + bed.release + 0.05);
+
+      if (bed.pulse > 0) {
+        const pulse = ctx.createOscillator();
+        pulse.type = 'sine';
+        pulse.frequency.setValueAtTime(bed.root, at);
+        const pulseGain = ctx.createGain();
+        pulseGain.gain.setValueAtTime(0.0001, at);
+        pulseGain.gain.exponentialRampToValueAtTime(bed.pulse, at + 0.008);
+        pulseGain.gain.exponentialRampToValueAtTime(0.0001, at + 0.22);
+        pulse.connect(pulseGain);
+        pulseGain.connect(master);
+        pulse.start(at);
+        pulse.stop(at + 0.25);
+      }
+
+      step += 1;
+    };
+
+    const leadTimer = window.setInterval(playLead, bed.step * 1000);
+    timers.push(leadTimer);
+    const firstLead = window.setTimeout(playLead, 800);
+    timers.push(firstLead);
+
     const now = ctx.currentTime;
     master.gain.setValueAtTime(0.0001, now);
-    master.gain.linearRampToValueAtTime(0.5, now + 1.8);
+    master.gain.linearRampToValueAtTime(0.4, now + 2.4);
 
-    fallbackAudio = { ctx, master, filter, nodes };
-    audioMode = 'roomtone';
+    generativeAudio = { ctx, master, filter, dry, reverb, wet, nodes, timers };
+    audioMode = 'generative';
     refreshAudioUI();
   }
 
-  function stopFallback() {
-    if (!fallbackAudio) return;
-    const { ctx, master, filter, nodes } = fallbackAudio;
-    fallbackAudio = null;
+  function stopGenerative() {
+    if (!generativeAudio) return;
+    const { ctx, master, filter, dry, reverb, wet, nodes, timers } = generativeAudio;
+    generativeAudio = null;
+
+    timers.forEach((timer) => {
+      window.clearTimeout(timer);
+      window.clearInterval(timer);
+    });
 
     try {
       const now = ctx.currentTime;
       master.gain.cancelScheduledValues(now);
-      master.gain.setTargetAtTime(0.0001, now, 0.08);
+      master.gain.setTargetAtTime(0.0001, now, 0.12);
       window.setTimeout(() => {
         nodes.forEach((node) => {
           try {
@@ -1151,13 +1405,14 @@
             /* already stopped */
           }
         });
-        try {
-          master.disconnect();
-          filter.disconnect();
-        } catch {
-          /* already disconnected */
-        }
-      }, 450);
+        [master, filter, dry, reverb, wet].forEach((node) => {
+          try {
+            node.disconnect();
+          } catch {
+            /* already disconnected */
+          }
+        });
+      }, 700);
     } catch {
       /* context already gone */
     }
@@ -1165,7 +1420,8 @@
 
   function refreshAudioUI() {
     const track = TRACKS[currentTrackKey] || TRACKS.archive;
-    const playing = soundEnabled && (audioMode === 'file' || audioMode === 'roomtone');
+    const bed = BEDS[currentTrackKey] || BEDS.archive;
+    const playing = soundEnabled && (audioMode === 'file' || audioMode === 'generative');
 
     [soundToggle, soundToggleReader].forEach((button) => {
       button.classList.toggle('is-off', !soundEnabled);
@@ -1189,9 +1445,9 @@
     } else if (audioMode === 'file') {
       nowEl.innerHTML = `${mini}now playing — ${titleLink(track)} · ${track.artist}`;
       audioHint.innerHTML = `bgm · ${titleLink(track)} — ${track.artist}`;
-    } else if (audioMode === 'roomtone') {
-      nowEl.innerHTML = `${mini}now playing — archive room tone`;
-      audioHint.innerHTML = `room tone · add ${fileName(track)} for “${track.title}” · ${neteaseLink(track)}`;
+    } else if (audioMode === 'generative') {
+      nowEl.innerHTML = `${mini}now playing — ${bed.title} · original score`;
+      audioHint.innerHTML = `generative bgm · add ${fileName(track)} for “${track.title}” · ${neteaseLink(track)}`;
     } else {
       nowEl.innerHTML = `${mini}queued — ${track.title}`;
       audioHint.innerHTML = `bgm · add ${fileName(track)} to start · ${neteaseLink(track)}`;
@@ -1201,17 +1457,18 @@
       archiveTrack.innerHTML = 'sound off <span aria-hidden="true">·</span> click to enable';
     } else if (audioMode === 'file') {
       archiveTrack.innerHTML = `now playing <span aria-hidden="true">·</span> ${titleLink(track)}`;
-    } else if (audioMode === 'roomtone') {
-      archiveTrack.innerHTML = `room tone <span aria-hidden="true">·</span> add ${fileName(track)}`;
+    } else if (audioMode === 'generative') {
+      archiveTrack.innerHTML = `original score <span aria-hidden="true">·</span> ${bed.title}`;
     } else {
       archiveTrack.innerHTML = 'sound on <span aria-hidden="true">·</span> click a disc';
     }
   }
 
-  function unlockAudio() {
+  function unlockAudio(event) {
+    if (event?.target instanceof Element && event.target.closest('#sound-toggle, #sound-toggle-reader, #intro-play')) return;
     if (!soundEnabled) return;
     ensureAudioContext();
-    if (audioMode === 'file' || audioMode === 'roomtone') return;
+    if (audioMode === 'file' || audioMode === 'generative') return;
     hasGesture = true;
     startAudio(currentTrackKey || 'archive');
   }
@@ -1219,6 +1476,7 @@
   /* ---------- copy email ---------- */
 
   async function copyText(text, button) {
+    playTactile('copy', currentKey || 'archive');
     const original = button.textContent;
     try {
       await navigator.clipboard.writeText(text);
@@ -1236,12 +1494,19 @@
   rail.addEventListener('click', (event) => {
     const item = event.target.closest('.rail-item');
     if (!item || !item.dataset.key || item.dataset.key === currentKey) return;
+    playTactile('switch', item.dataset.key);
     showCategory(item.dataset.key, { audio: true });
   });
 
   docBody.addEventListener('click', (event) => {
     const copyBtn = event.target.closest('[data-copy]');
-    if (copyBtn) copyText(copyBtn.dataset.copy, copyBtn);
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copy, copyBtn);
+      return;
+    }
+    if (event.target.closest('a')) {
+      playTactile('tap', currentKey || 'archive');
+    }
   });
 
   soundToggle.addEventListener('click', onSoundClick);
