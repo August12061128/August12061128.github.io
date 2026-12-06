@@ -15,7 +15,7 @@
       accent: '#f2f0e8',
       note: 'game developer & digital-animation student',
       body: `
-        <p class="lede">我是 <strong>Plumage1206</strong>，在电子科技大学读软件工程（数字动漫），<br>做游戏，也收集声音。</p>
+        <p class="lede">我是 <strong>August12061128</strong>，在电子科技大学读软件工程（数字动漫），<br>做游戏，也收集声音。</p>
         <ul class="facts">
           <li><span>based in</span><strong>成都，中国</strong></li>
           <li><span>studying</span><strong>电子科技大学 · 数字动漫 · 2024–至今<br><span class="fact-sub">新加坡国立大学 暑校 · 2026.07–2026.08</span></strong></li>
