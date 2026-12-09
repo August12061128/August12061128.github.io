@@ -1,0 +1,1511 @@
+{
+  "collection": "Field Notes",
+  "subtitle": "Oasis · 五月天 · Hamilton · Queen · Taylor Swift",
+  "albums": [
+    {
+      "id": "oasis-definitely-maybe",
+      "title": "Definitely Maybe",
+      "artist": "Oasis",
+      "year": 1994,
+      "genre": "britpop / rock",
+      "catalog": "FN-12",
+      "motif": "grid",
+      "root": 103.83,
+      "colors": [
+        "#2f373d",
+        "#f0e9da",
+        "#c4a87c",
+        "#6f8a86"
+      ],
+      "cover": "music/covers/oasis-definitely-maybe.jpg",
+      "tracks": [
+        {
+          "title": "Rock 'n' Roll Star",
+          "duration": 322
+        },
+        {
+          "title": "Shakermaker",
+          "duration": 308
+        },
+        {
+          "title": "Live Forever",
+          "duration": 277
+        },
+        {
+          "title": "Up in the Sky",
+          "duration": 268
+        },
+        {
+          "title": "Columbia",
+          "duration": 377
+        },
+        {
+          "title": "Supersonic",
+          "duration": 284
+        },
+        {
+          "title": "Bring It On Down",
+          "duration": 258
+        },
+        {
+          "title": "Cigarettes & Alcohol",
+          "duration": 289
+        },
+        {
+          "title": "Digsy's Dinner",
+          "duration": 152
+        },
+        {
+          "title": "Slide Away",
+          "duration": 392
+        },
+        {
+          "title": "Married with Children",
+          "duration": 193
+        }
+      ]
+    },
+    {
+      "id": "oasis-morning-glory",
+      "title": "(What's the Story) Morning Glory?",
+      "artist": "Oasis",
+      "year": 1995,
+      "genre": "britpop / rock",
+      "catalog": "FN-13",
+      "motif": "wave",
+      "root": 123.47,
+      "colors": [
+        "#33302e",
+        "#eef0ea",
+        "#b1a89a",
+        "#7e8a86"
+      ],
+      "cover": "music/covers/oasis-morning-glory.jpg",
+      "tracks": [
+        {
+          "title": "Hello",
+          "duration": 203
+        },
+        {
+          "title": "Roll with It",
+          "duration": 240
+        },
+        {
+          "title": "Wonderwall",
+          "duration": 259
+        },
+        {
+          "title": "Don't Look Back in Anger",
+          "duration": 288
+        },
+        {
+          "title": "Hey Now!",
+          "duration": 342
+        },
+        {
+          "title": "The Swamp Song (Version 1)",
+          "duration": 45
+        },
+        {
+          "title": "Some Might Say",
+          "duration": 328
+        },
+        {
+          "title": "Cast No Shadow",
+          "duration": 295
+        },
+        {
+          "title": "She's Electric",
+          "duration": 221
+        },
+        {
+          "title": "Morning Glory",
+          "duration": 304
+        },
+        {
+          "title": "The Swamp Song (Version 2)",
+          "duration": 39
+        },
+        {
+          "title": "Champagne Supernova",
+          "duration": 451
+        }
+      ]
+    },
+    {
+      "id": "oasis-wonderwall",
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "year": 1995,
+      "genre": "britpop / EP",
+      "catalog": "FN-14",
+      "motif": "orb",
+      "root": 146.83,
+      "colors": [
+        "#232422",
+        "#eef0ee",
+        "#8b948e",
+        "#4f554f"
+      ],
+      "cover": "music/covers/oasis-wonderwall-ep.jpg",
+      "tracks": [
+        {
+          "title": "Wonderwall",
+          "duration": 259
+        },
+        {
+          "title": "Round Are Way",
+          "duration": 342
+        },
+        {
+          "title": "The Swamp Song",
+          "duration": 259
+        },
+        {
+          "title": "The Masterplan",
+          "duration": 322
+        }
+      ]
+    },
+    {
+      "id": "mayday-1999",
+      "title": "五月天第一张创作专辑",
+      "artist": "五月天",
+      "year": 1999,
+      "genre": "mandopop / rock",
+      "catalog": "MD-01",
+      "motif": "wave",
+      "root": 98.0,
+      "colors": [
+        "#243229",
+        "#e8eee7",
+        "#8fb0a0",
+        "#d7b45c"
+      ],
+      "cover": "music/covers/mayday-1999-first-album.jpg",
+      "tracks": [
+        {
+          "title": "疯狂世界",
+          "duration": 213
+        },
+        {
+          "title": "拥抱",
+          "duration": 255
+        },
+        {
+          "title": "透露",
+          "duration": 217
+        },
+        {
+          "title": "生活",
+          "duration": 240
+        },
+        {
+          "title": "爱情的模样",
+          "duration": 307
+        },
+        {
+          "title": "嘿!我要走了",
+          "duration": 247
+        },
+        {
+          "title": "轧车",
+          "duration": 157
+        },
+        {
+          "title": "志明与春娇",
+          "duration": 282
+        },
+        {
+          "title": "Hosee",
+          "duration": 160
+        },
+        {
+          "title": "黑白讲",
+          "duration": 236
+        },
+        {
+          "title": "I Love You 无望",
+          "duration": 287
+        },
+        {
+          "title": "风若吹",
+          "duration": 236
+        }
+      ]
+    },
+    {
+      "id": "mayday-2000",
+      "title": "爱情万岁",
+      "artist": "五月天",
+      "year": 2000,
+      "genre": "mandopop / rock",
+      "catalog": "MD-02",
+      "motif": "orb",
+      "root": 110.0,
+      "colors": [
+        "#cbe5e3",
+        "#123033",
+        "#4dc5d3",
+        "#8fb6af"
+      ],
+      "cover": "music/covers/mayday-2000-love-victorious.jpg",
+      "tracks": [
+        {
+          "title": "为什么 (今日的爱情)",
+          "duration": 113
+        },
+        {
+          "title": "终结孤单",
+          "duration": 189
+        },
+        {
+          "title": "明白",
+          "duration": 281
+        },
+        {
+          "title": "心中无别人",
+          "duration": 252
+        },
+        {
+          "title": "有你的将来",
+          "duration": 338
+        },
+        {
+          "title": "憨人",
+          "duration": 250
+        },
+        {
+          "title": "叫我第一名",
+          "duration": 151
+        },
+        {
+          "title": "雨眠",
+          "duration": 223
+        },
+        {
+          "title": "罗密欧与茱丽叶",
+          "duration": 201
+        },
+        {
+          "title": "温柔",
+          "duration": 270
+        },
+        {
+          "title": "爱情万岁",
+          "duration": 362
+        },
+        {
+          "title": "反而",
+          "duration": 375
+        }
+      ]
+    },
+    {
+      "id": "mayday-2001",
+      "title": "人生海海",
+      "artist": "五月天",
+      "year": 2001,
+      "genre": "mandopop / rock",
+      "catalog": "MD-03",
+      "motif": "wave",
+      "root": 123.47,
+      "colors": [
+        "#1d2120",
+        "#eceee9",
+        "#7b9d9c",
+        "#3a3f42"
+      ],
+      "cover": "music/covers/mayday-2001-people-life.jpg",
+      "tracks": [
+        {
+          "title": "一颗苹果",
+          "duration": 171
+        },
+        {
+          "title": "能不能不要说",
+          "duration": 245
+        },
+        {
+          "title": "好不好",
+          "duration": 260
+        },
+        {
+          "title": "相信",
+          "duration": 301
+        },
+        {
+          "title": "OK啦!",
+          "duration": 170
+        },
+        {
+          "title": "借问众神明",
+          "duration": 200
+        },
+        {
+          "title": "永远的永远",
+          "duration": 256
+        },
+        {
+          "title": "彩虹",
+          "duration": 293
+        },
+        {
+          "title": "啾啾啾",
+          "duration": 229
+        },
+        {
+          "title": "纯真",
+          "duration": 255
+        },
+        {
+          "title": "候鸟 (feat. Glay)",
+          "duration": 314
+        },
+        {
+          "title": "人生海海",
+          "duration": 283
+        }
+      ]
+    },
+    {
+      "id": "mayday-2003",
+      "title": "时光机",
+      "artist": "五月天",
+      "year": 2003,
+      "genre": "mandopop / pop rock",
+      "catalog": "MD-04",
+      "motif": "grid",
+      "root": 87.31,
+      "colors": [
+        "#2c3331",
+        "#e8ece9",
+        "#9fb8b5",
+        "#68736f"
+      ],
+      "cover": "music/covers/mayday-2003-time-machine.jpg",
+      "tracks": [
+        {
+          "title": "轻功",
+          "duration": 257
+        },
+        {
+          "title": "恒星的恒心",
+          "duration": 255
+        },
+        {
+          "title": "雌雄同体",
+          "duration": 312
+        },
+        {
+          "title": "阿姆斯壮",
+          "duration": 179
+        },
+        {
+          "title": "而我知道",
+          "duration": 252
+        },
+        {
+          "title": "赌神",
+          "duration": 215
+        },
+        {
+          "title": "别惹我",
+          "duration": 187
+        },
+        {
+          "title": "九号球",
+          "duration": 277
+        },
+        {
+          "title": "武装",
+          "duration": 227
+        },
+        {
+          "title": "时光机",
+          "duration": 220
+        },
+        {
+          "title": "我们 (时时刻刻)",
+          "duration": 265
+        },
+        {
+          "title": "在这一秒",
+          "duration": 154
+        },
+        {
+          "title": "生命有一种绝对",
+          "duration": 263
+        },
+        {
+          "title": "王子面",
+          "duration": 254
+        },
+        {
+          "title": "小时候",
+          "duration": 306
+        }
+      ]
+    },
+    {
+      "id": "mayday-2004",
+      "title": "神的孩子都在跳舞",
+      "artist": "五月天",
+      "year": 2004,
+      "genre": "mandopop / rock",
+      "catalog": "MD-05",
+      "motif": "orb",
+      "root": 103.83,
+      "colors": [
+        "#2a241f",
+        "#eef0e8",
+        "#8fb999",
+        "#799d7f"
+      ],
+      "cover": "music/covers/mayday-2004-children-dancing.jpg",
+      "tracks": [
+        {
+          "title": "孙悟空",
+          "duration": 252
+        },
+        {
+          "title": "倔强",
+          "duration": 262
+        },
+        {
+          "title": "垃圾车",
+          "duration": 257
+        },
+        {
+          "title": "小护士",
+          "duration": 163
+        },
+        {
+          "title": "让我照顾你",
+          "duration": 239
+        },
+        {
+          "title": "约翰蓝侬",
+          "duration": 205
+        },
+        {
+          "title": "回来吧",
+          "duration": 271
+        },
+        {
+          "title": "错错错",
+          "duration": 225
+        },
+        {
+          "title": "晚安 地球人",
+          "duration": 248
+        },
+        {
+          "title": "超人",
+          "duration": 269
+        },
+        {
+          "title": "神的孩子都在跳舞",
+          "duration": 38
+        },
+        {
+          "title": "圣诞夜惊魂",
+          "duration": 163
+        },
+        {
+          "title": "垃圾车 (朋友版)",
+          "duration": 244
+        }
+      ]
+    },
+    {
+      "id": "mayday-2006",
+      "title": "为爱而生",
+      "artist": "五月天",
+      "year": 2006,
+      "genre": "mandopop / pop rock",
+      "catalog": "MD-06",
+      "motif": "wave",
+      "root": 116.54,
+      "colors": [
+        "#071720",
+        "#e7f0f0",
+        "#7fa8a9",
+        "#9cb4b4"
+      ],
+      "cover": "music/covers/mayday-2006-born-to-love.jpg",
+      "tracks": [
+        {
+          "title": "前传",
+          "duration": 44
+        },
+        {
+          "title": "为爱而生",
+          "duration": 255
+        },
+        {
+          "title": "天使",
+          "duration": 251
+        },
+        {
+          "title": "我又初恋了",
+          "duration": 234
+        },
+        {
+          "title": "香水",
+          "duration": 277
+        },
+        {
+          "title": "摩托车日记",
+          "duration": 288
+        },
+        {
+          "title": "最重要的小事",
+          "duration": 291
+        },
+        {
+          "title": "快乐很伟大",
+          "duration": 186
+        },
+        {
+          "title": "忘词",
+          "duration": 252
+        },
+        {
+          "title": "宠上天",
+          "duration": 270
+        },
+        {
+          "title": "米老鼠",
+          "duration": 198
+        },
+        {
+          "title": "一千个世纪",
+          "duration": 302
+        },
+        {
+          "title": "胎音",
+          "duration": 148
+        }
+      ]
+    },
+    {
+      "id": "mayday-2008",
+      "title": "后青春期的诗",
+      "artist": "五月天",
+      "year": 2008,
+      "genre": "mandopop / pop rock",
+      "catalog": "MD-07",
+      "motif": "grid",
+      "root": 130.81,
+      "colors": [
+        "#17150f",
+        "#ece9dc",
+        "#8a8454",
+        "#46452d"
+      ],
+      "cover": "music/covers/mayday-2008-late-youth.jpg",
+      "tracks": [
+        {
+          "title": "突然好想你",
+          "duration": 266
+        },
+        {
+          "title": "生存以上 生活以下",
+          "duration": 278
+        },
+        {
+          "title": "你不是真正的快乐",
+          "duration": 300
+        },
+        {
+          "title": "爆肝",
+          "duration": 180
+        },
+        {
+          "title": "噢买尬",
+          "duration": 176
+        },
+        {
+          "title": "出头天",
+          "duration": 252
+        },
+        {
+          "title": "我心中尚未崩坏的地方",
+          "duration": 325
+        },
+        {
+          "title": "春天的呐喊",
+          "duration": 223
+        },
+        {
+          "title": "夜访吸血鬼",
+          "duration": 250
+        },
+        {
+          "title": "如烟",
+          "duration": 314
+        },
+        {
+          "title": "后青春期的诗",
+          "duration": 139
+        },
+        {
+          "title": "笑忘歌",
+          "duration": 254
+        }
+      ]
+    },
+    {
+      "id": "mayday-2011",
+      "title": "第二人生（末日版）",
+      "artist": "五月天",
+      "year": 2011,
+      "genre": "mandopop / rock",
+      "catalog": "MD-08",
+      "motif": "bars",
+      "root": 82.41,
+      "colors": [
+        "#101010",
+        "#f0f0ec",
+        "#8a8f83",
+        "#65695f"
+      ],
+      "cover": "music/covers/mayday-2011-second-life.jpg",
+      "tracks": [
+        {
+          "title": "2012",
+          "duration": 288
+        },
+        {
+          "title": "仓颉",
+          "duration": 302
+        },
+        {
+          "title": "洗衣机",
+          "duration": 243
+        },
+        {
+          "title": "歪腰",
+          "duration": 189
+        },
+        {
+          "title": "干杯",
+          "duration": 289
+        },
+        {
+          "title": "我不愿让你一个人",
+          "duration": 266
+        },
+        {
+          "title": "星空",
+          "duration": 284
+        },
+        {
+          "title": "三个傻瓜",
+          "duration": 255
+        },
+        {
+          "title": "末日",
+          "duration": 4
+        },
+        {
+          "title": "OAOA (丢掉名字性别)",
+          "duration": 283
+        },
+        {
+          "title": "第二人生",
+          "duration": 269
+        },
+        {
+          "title": "诺亚方舟",
+          "duration": 345
+        },
+        {
+          "title": "有些事现在不做 一辈子都不会做了",
+          "duration": 228
+        },
+        {
+          "title": "T1213121",
+          "duration": 130
+        }
+      ]
+    },
+    {
+      "id": "mayday-2016",
+      "title": "自传",
+      "artist": "五月天",
+      "year": 2016,
+      "genre": "mandopop / rock",
+      "catalog": "MD-09",
+      "motif": "sun",
+      "root": 146.83,
+      "colors": [
+        "#d9e8e4",
+        "#1a2622",
+        "#7d9a72",
+        "#c1d197"
+      ],
+      "cover": "music/covers/mayday-2016-autobiography.jpg",
+      "tracks": [
+        {
+          "title": "如果我们不曾相遇",
+          "duration": 202
+        },
+        {
+          "title": "成名在望",
+          "duration": 308
+        },
+        {
+          "title": "好好 (想把你写成一首歌)",
+          "duration": 199
+        },
+        {
+          "title": "兄弟",
+          "duration": 248
+        },
+        {
+          "title": "人生有限公司",
+          "duration": 218
+        },
+        {
+          "title": "后来的我们",
+          "duration": 346
+        },
+        {
+          "title": "顽固",
+          "duration": 264
+        },
+        {
+          "title": "派对动物",
+          "duration": 250
+        },
+        {
+          "title": "最好的一天",
+          "duration": 243
+        },
+        {
+          "title": "少年他的奇幻漂流",
+          "duration": 276
+        },
+        {
+          "title": "终于结束的起点",
+          "duration": 307
+        },
+        {
+          "title": "任意门",
+          "duration": 273
+        },
+        {
+          "title": "转眼",
+          "duration": 367
+        },
+        {
+          "title": "What's Your Story?",
+          "duration": 19
+        },
+        {
+          "title": "你说那C和弦就是...",
+          "duration": 137
+        }
+      ]
+    },
+    {
+      "id": "hamilton",
+      "title": "Hamilton",
+      "artist": "Original Broadway Cast",
+      "year": 2015,
+      "genre": "musical / hip-hop",
+      "catalog": "FN-10",
+      "motif": "type",
+      "root": 73.42,
+      "colors": [
+        "#0e0b06",
+        "#f2e8d5",
+        "#d69935",
+        "#ba7d2e"
+      ],
+      "cover": "music/covers/hamilton.jpg",
+      "tracks": [
+        {
+          "title": "Alexander Hamilton",
+          "duration": 237
+        },
+        {
+          "title": "Aaron Burr, Sir",
+          "duration": 157
+        },
+        {
+          "title": "My Shot",
+          "duration": 333
+        },
+        {
+          "title": "The Story of Tonight",
+          "duration": 92
+        },
+        {
+          "title": "The Schuyler Sisters",
+          "duration": 187
+        },
+        {
+          "title": "Farmer Refuted",
+          "duration": 113
+        },
+        {
+          "title": "You'll Be Back",
+          "duration": 208
+        },
+        {
+          "title": "Right Hand Man",
+          "duration": 322
+        },
+        {
+          "title": "A Winter's Ball",
+          "duration": 70
+        },
+        {
+          "title": "Helpless",
+          "duration": 250
+        },
+        {
+          "title": "Satisfied",
+          "duration": 329
+        },
+        {
+          "title": "The Story of Tonight (Reprise)",
+          "duration": 116
+        },
+        {
+          "title": "Wait For It",
+          "duration": 194
+        },
+        {
+          "title": "Stay Alive",
+          "duration": 159
+        },
+        {
+          "title": "Ten Duel Commandments",
+          "duration": 107
+        },
+        {
+          "title": "Meet Me Inside",
+          "duration": 84
+        },
+        {
+          "title": "That Would Be Enough",
+          "duration": 178
+        },
+        {
+          "title": "Guns and Ships",
+          "duration": 128
+        },
+        {
+          "title": "History Has Its Eyes On You",
+          "duration": 97
+        },
+        {
+          "title": "Yorktown (The World Turned Upside Down)",
+          "duration": 243
+        },
+        {
+          "title": "What Comes Next?",
+          "duration": 99
+        },
+        {
+          "title": "Dear Theodosia",
+          "duration": 184
+        },
+        {
+          "title": "Non-Stop",
+          "duration": 385
+        },
+        {
+          "title": "What'd I Miss",
+          "duration": 237
+        },
+        {
+          "title": "Cabinet Battle #1",
+          "duration": 215
+        },
+        {
+          "title": "Take a Break",
+          "duration": 286
+        },
+        {
+          "title": "Say No To This",
+          "duration": 242
+        },
+        {
+          "title": "The Room Where It Happens",
+          "duration": 318
+        },
+        {
+          "title": "Schuyler Defeated",
+          "duration": 64
+        },
+        {
+          "title": "Cabinet Battle #2",
+          "duration": 143
+        },
+        {
+          "title": "Washington On Your Side",
+          "duration": 181
+        },
+        {
+          "title": "One Last Time",
+          "duration": 296
+        },
+        {
+          "title": "I Know Him",
+          "duration": 98
+        },
+        {
+          "title": "The Adams Administration",
+          "duration": 55
+        },
+        {
+          "title": "We Know",
+          "duration": 142
+        },
+        {
+          "title": "Hurricane",
+          "duration": 144
+        },
+        {
+          "title": "The Reynolds Pamphlet",
+          "duration": 128
+        },
+        {
+          "title": "Burn",
+          "duration": 225
+        },
+        {
+          "title": "Blow Us All Away",
+          "duration": 174
+        },
+        {
+          "title": "Stay Alive (Reprise)",
+          "duration": 112
+        },
+        {
+          "title": "It's Quiet Uptown",
+          "duration": 270
+        },
+        {
+          "title": "The Election Of 1800",
+          "duration": 238
+        },
+        {
+          "title": "Your Obedient Servant",
+          "duration": 150
+        },
+        {
+          "title": "Best of Wives and Best of Women",
+          "duration": 48
+        },
+        {
+          "title": "The World Was Wide Enough",
+          "duration": 302
+        },
+        {
+          "title": "Who Lives, Who Dies, Who Tells Your Story",
+          "duration": 217
+        }
+      ]
+    },
+    {
+      "id": "queen-absolute-greatest",
+      "title": "Absolute Greatest",
+      "artist": "Queen",
+      "year": 2009,
+      "genre": "rock / compilation",
+      "catalog": "FN-11",
+      "motif": "orb",
+      "root": 110.0,
+      "colors": [
+        "#c9c4bc",
+        "#151412",
+        "#b0241f",
+        "#6f6a64"
+      ],
+      "cover": "music/covers/queen-absolute-greatest.jpg",
+      "tracks": [
+        {
+          "title": "We Will Rock You",
+          "duration": 123
+        },
+        {
+          "title": "We Are the Champions",
+          "duration": 181
+        },
+        {
+          "title": "Radio Ga Ga",
+          "duration": 348
+        },
+        {
+          "title": "Another One Bites the Dust",
+          "duration": 215
+        },
+        {
+          "title": "I Want It All",
+          "duration": 241
+        },
+        {
+          "title": "Crazy Little Thing Called Love",
+          "duration": 164
+        },
+        {
+          "title": "A Kind of Magic",
+          "duration": 265
+        },
+        {
+          "title": "Under Pressure",
+          "duration": 243
+        },
+        {
+          "title": "One Vision",
+          "duration": 245
+        },
+        {
+          "title": "You're My Best Friend",
+          "duration": 171
+        },
+        {
+          "title": "Don't Stop Me Now",
+          "duration": 210
+        },
+        {
+          "title": "Killer Queen",
+          "duration": 181
+        },
+        {
+          "title": "These Are the Days of Our Lives",
+          "duration": 253
+        },
+        {
+          "title": "Who Wants to Live Forever",
+          "duration": 295
+        },
+        {
+          "title": "Seven Seas of Rhye",
+          "duration": 167
+        },
+        {
+          "title": "Heaven for Everyone",
+          "duration": 284
+        },
+        {
+          "title": "Somebody to Love",
+          "duration": 296
+        },
+        {
+          "title": "I Want to Break Free",
+          "duration": 260
+        },
+        {
+          "title": "The Show Must Go On",
+          "duration": 273
+        },
+        {
+          "title": "Bohemian Rhapsody",
+          "duration": 357
+        }
+      ]
+    },
+    {
+      "id": "taylor-1989",
+      "title": "1989",
+      "artist": "Taylor Swift",
+      "year": 2014,
+      "genre": "synth-pop / pop",
+      "catalog": "FN-15",
+      "motif": "grid",
+      "root": 130.81,
+      "colors": [
+        "#d7cdb8",
+        "#28251f",
+        "#a99086",
+        "#e4e5dc"
+      ],
+      "cover": "music/covers/taylor-swift-1989.jpg",
+      "tracks": [
+        {
+          "title": "Welcome To New York",
+          "duration": 213
+        },
+        {
+          "title": "Blank Space",
+          "duration": 232
+        },
+        {
+          "title": "Style",
+          "duration": 231
+        },
+        {
+          "title": "Out of the Woods",
+          "duration": 236
+        },
+        {
+          "title": "All You Had To Do Was Stay",
+          "duration": 193
+        },
+        {
+          "title": "Shake It Off",
+          "duration": 219
+        },
+        {
+          "title": "I Wish You Would",
+          "duration": 207
+        },
+        {
+          "title": "Bad Blood",
+          "duration": 212
+        },
+        {
+          "title": "Wildest Dreams",
+          "duration": 220
+        },
+        {
+          "title": "How You Get the Girl",
+          "duration": 248
+        },
+        {
+          "title": "This Love",
+          "duration": 250
+        },
+        {
+          "title": "I Know Places",
+          "duration": 196
+        },
+        {
+          "title": "Clean",
+          "duration": 271
+        }
+      ]
+    },
+    {
+      "id": "taylor-reputation",
+      "title": "reputation",
+      "artist": "Taylor Swift",
+      "year": 2017,
+      "genre": "pop / electropop",
+      "catalog": "FN-16",
+      "motif": "type",
+      "root": 87.31,
+      "colors": [
+        "#171717",
+        "#f2f0eb",
+        "#a9a9a9",
+        "#4a4a4a"
+      ],
+      "cover": "music/covers/taylor-swift-reputation.jpg",
+      "tracks": [
+        {
+          "title": "...Ready For It?",
+          "duration": 208
+        },
+        {
+          "title": "End Game (feat. Ed Sheeran & Future)",
+          "duration": 245
+        },
+        {
+          "title": "I Did Something Bad",
+          "duration": 238
+        },
+        {
+          "title": "Don't Blame Me",
+          "duration": 236
+        },
+        {
+          "title": "Delicate",
+          "duration": 232
+        },
+        {
+          "title": "Look What You Made Me Do",
+          "duration": 212
+        },
+        {
+          "title": "So It Goes...",
+          "duration": 228
+        },
+        {
+          "title": "Gorgeous",
+          "duration": 210
+        },
+        {
+          "title": "Getaway Car",
+          "duration": 234
+        },
+        {
+          "title": "King of My Heart",
+          "duration": 214
+        },
+        {
+          "title": "Dancing With Our Hands Tied",
+          "duration": 211
+        },
+        {
+          "title": "Dress",
+          "duration": 230
+        },
+        {
+          "title": "This Is Why We Can't Have Nice Things",
+          "duration": 207
+        },
+        {
+          "title": "Call It What You Want",
+          "duration": 204
+        },
+        {
+          "title": "New Year's Day",
+          "duration": 235
+        }
+      ]
+    },
+    {
+      "id": "taylor-lover",
+      "title": "Lover",
+      "artist": "Taylor Swift",
+      "year": 2019,
+      "genre": "pop / synth-pop",
+      "catalog": "FN-17",
+      "motif": "sun",
+      "root": 98.0,
+      "colors": [
+        "#f0c4d8",
+        "#3a2230",
+        "#a4b9d8",
+        "#f4a9cf"
+      ],
+      "cover": "music/covers/taylor-swift-lover.jpg",
+      "tracks": [
+        {
+          "title": "I Forgot That You Existed",
+          "duration": 171
+        },
+        {
+          "title": "Cruel Summer",
+          "duration": 178
+        },
+        {
+          "title": "Lover",
+          "duration": 221
+        },
+        {
+          "title": "The Man",
+          "duration": 190
+        },
+        {
+          "title": "The Archer",
+          "duration": 211
+        },
+        {
+          "title": "I Think He Knows",
+          "duration": 173
+        },
+        {
+          "title": "Miss Americana & The Heartbreak Prince",
+          "duration": 234
+        },
+        {
+          "title": "Paper Rings",
+          "duration": 222
+        },
+        {
+          "title": "Cornelia Street",
+          "duration": 287
+        },
+        {
+          "title": "Death By A Thousand Cuts",
+          "duration": 199
+        },
+        {
+          "title": "London Boy",
+          "duration": 190
+        },
+        {
+          "title": "Soon You'll Get Better (feat. The Chicks)",
+          "duration": 202
+        },
+        {
+          "title": "False God",
+          "duration": 200
+        },
+        {
+          "title": "You Need To Calm Down",
+          "duration": 171
+        },
+        {
+          "title": "Afterglow",
+          "duration": 223
+        },
+        {
+          "title": "ME! (feat. Brendon Urie of Panic! At The Disco)",
+          "duration": 193
+        },
+        {
+          "title": "It's Nice To Have A Friend",
+          "duration": 150
+        },
+        {
+          "title": "Daylight",
+          "duration": 293
+        }
+      ]
+    },
+    {
+      "id": "taylor-folklore",
+      "title": "folklore",
+      "artist": "Taylor Swift",
+      "year": 2020,
+      "genre": "indie folk / alternative",
+      "catalog": "FN-18",
+      "motif": "wave",
+      "root": 110.0,
+      "colors": [
+        "#b9b9b4",
+        "#1e201d",
+        "#5c605a",
+        "#8f8f8f"
+      ],
+      "cover": "music/covers/taylor-swift-folklore.jpg",
+      "tracks": [
+        {
+          "title": "the 1",
+          "duration": 210
+        },
+        {
+          "title": "cardigan",
+          "duration": 240
+        },
+        {
+          "title": "the last great american dynasty",
+          "duration": 231
+        },
+        {
+          "title": "exile (feat. Bon Iver)",
+          "duration": 286
+        },
+        {
+          "title": "my tears ricochet",
+          "duration": 256
+        },
+        {
+          "title": "mirrorball",
+          "duration": 209
+        },
+        {
+          "title": "seven",
+          "duration": 209
+        },
+        {
+          "title": "august",
+          "duration": 262
+        },
+        {
+          "title": "this is me trying",
+          "duration": 195
+        },
+        {
+          "title": "illicit affairs",
+          "duration": 191
+        },
+        {
+          "title": "invisible string",
+          "duration": 253
+        },
+        {
+          "title": "mad woman",
+          "duration": 237
+        },
+        {
+          "title": "epiphany",
+          "duration": 290
+        },
+        {
+          "title": "betty",
+          "duration": 295
+        },
+        {
+          "title": "peace",
+          "duration": 234
+        },
+        {
+          "title": "hoax",
+          "duration": 220
+        }
+      ]
+    },
+    {
+      "id": "taylor-midnights",
+      "title": "Midnights",
+      "artist": "Taylor Swift",
+      "year": 2022,
+      "genre": "pop / synth-pop",
+      "catalog": "FN-19",
+      "motif": "orb",
+      "root": 116.54,
+      "colors": [
+        "#2b1c25",
+        "#ece9e4",
+        "#b0766d",
+        "#7d4447"
+      ],
+      "cover": "music/covers/taylor-swift-midnights.jpg",
+      "tracks": [
+        {
+          "title": "Lavender Haze",
+          "duration": 202
+        },
+        {
+          "title": "Maroon",
+          "duration": 218
+        },
+        {
+          "title": "Anti-Hero",
+          "duration": 201
+        },
+        {
+          "title": "Snow On The Beach (feat. Lana Del Rey)",
+          "duration": 256
+        },
+        {
+          "title": "You're On Your Own, Kid",
+          "duration": 194
+        },
+        {
+          "title": "Midnight Rain",
+          "duration": 175
+        },
+        {
+          "title": "Question...?",
+          "duration": 211
+        },
+        {
+          "title": "Vigilante Shit",
+          "duration": 165
+        },
+        {
+          "title": "Bejeweled",
+          "duration": 194
+        },
+        {
+          "title": "Labyrinth",
+          "duration": 248
+        },
+        {
+          "title": "Karma",
+          "duration": 205
+        },
+        {
+          "title": "Sweet Nothing",
+          "duration": 188
+        },
+        {
+          "title": "Mastermind",
+          "duration": 191
+        }
+      ]
+    }
+  ]
+}

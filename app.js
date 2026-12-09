@@ -107,6 +107,14 @@
             <span class="work-no">B3</span>
           </article>
         </div>
+        <button class="field-music" type="button" data-open-music>
+          <span class="field-music-copy">
+            <span class="work-meta">field notes · 03 / music</span>
+            <span class="field-music-title">Record wall</span>
+          </span>
+          <span class="field-music-shelf" data-music-shelf aria-hidden="true"></span>
+          <span class="field-music-open">enter the record wall <span aria-hidden="true">↗</span></span>
+        </button>
       `
     },
     {
@@ -347,7 +355,6 @@
   const audioHint = document.getElementById('audio-hint');
 
   const loading = document.getElementById('loading');
-  const loadingDisc = document.getElementById('loading-disc');
   const loadingProgress = document.getElementById('loading-progress');
   const loadingMeta = document.getElementById('loading-meta');
   const dragLayer = document.getElementById('drag-layer');
@@ -763,7 +770,6 @@
     const duration = reduceMotion ? 440 : 1450;
 
     loading.style.setProperty('--accent', cat.accent);
-    loadingDisc.className = `loading-disc ${cat.surface}`;
     loadingMeta.textContent = `${cat.no} / ${cat.discText}`;
     loadingProgress.style.transition = 'none';
     loadingProgress.style.width = '0%';
@@ -1516,8 +1522,14 @@
 
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && currentView === 'reader') {
+      if (document.body.classList.contains('music-open')) return;
       closeReader();
     }
+  });
+
+  window.addEventListener('musicroom:audio', (event) => {
+    if (!soundEnabled || audioMode !== 'file') return;
+    fadeAudioTo(event.detail && event.detail.active ? 0.16 : 0.6, 650);
   });
 
   window.addEventListener('pointerdown', unlockAudio, { capture: true });
